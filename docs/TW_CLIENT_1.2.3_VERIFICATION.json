@@ -106,5 +106,17 @@
         "http": 200
       }
     ]
+  },
+  "subsequentObservation": {
+    "date": "2026-12-09",
+    "platform": "MuMu Android",
+    "versionName": "1.2.3",
+    "versionCode": 26112616,
+    "resourcePromptMB": 501.6,
+    "resourceUpdateCompleted": true,
+    "gameHomeReached": true,
+    "installerVersionIndependentlyVerified": false,
+    "physicalPhoneTested": false,
+    "scope": "One emulator. The runtime field records the earlier manual upgrade only. No particular installer build or broader compatibility is established."
   }
 }
