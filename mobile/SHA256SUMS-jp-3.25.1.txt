@@ -1,0 +1,4 @@
+aaafb086a918b7d5ce867041781af9514d545dd73f30afe25781db564b530159  com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk
+a68e50738beee584db0913d5823060c841e0f69fbc8a6c07f06fbc62f2fa09e2  com.aniplex.magia.exedra.jp.apk
+a526b641c6abcd7f958eed44ce350b165665cddf1f92742949c39b10ceb8c768  base_assets.apk
+9eb13fce470756a1fca9c72568096a5a20f0dd5ed414165286afcdb7927bb04b  config.arm64_v8a.apk

@@ -1,0 +1,110 @@
+{
+  "platform": "android-tw",
+  "packageName": "tw.sonet.magiaexedra",
+  "versionName": "1.2.3",
+  "versionCode": 26112616,
+  "minSdk": 28,
+  "verifiedAt": "2026-12-09",
+  "publicationStatus": "PUBLISHED",
+  "xapk": {
+    "length": 901557328,
+    "sha256": "2d67a240a452518e4bf9f8b33120a0edaad0f9752b1c2204c2726c36e410c447",
+    "assetName": "tw.sonet.magiaexedra-1.2.3-26112616.xapk"
+  },
+  "splits": {
+    "base": {
+      "length": 15665825,
+      "sha256": "f82b2a6e3b6f26989aef2fc9e37bb3fb562e9ef020de8a620698f8e0057f9132"
+    },
+    "base_assets": {
+      "length": 641789078,
+      "sha256": "d0984b1f2d2b2a15d6ec8aefacd26289b27a8417c6833689ff7edaebca9d15c7"
+    },
+    "config.arm64_v8a": {
+      "length": 243801003,
+      "sha256": "e29574b9bac7071786400e93790f127fcf9ee30721573fc3bf266e470242c3d7"
+    }
+  },
+  "signerCertificateSha256": "5cc7d069ae980bcc92129f1238d2e4377bb31f881b1a51635afe9bb1c4db57c9",
+  "signatureVerification": {
+    "status": "PASS",
+    "method": "apksigner verify and aapt dump badging; both SDK tools on all three APKs",
+    "basis": "2026-12-09 signature verification"
+  },
+  "source": {
+    "endpoint": "https://d.apkpure.net/b/XAPK/tw.sonet.magiaexedra?version=latest",
+    "mutable": true
+  },
+  "runtime": {
+    "installation": "MANUAL_IN_PLACE_UPGRADE_SUCCESS",
+    "previousVersion": "1.1.3",
+    "firstInstallTimeRetained": true,
+    "launch": "EXITED_TO_PLAY_ACQUISITION",
+    "installerRecorded": false,
+    "store": "NOT_AVAILABLE_IN_TEST_REGION",
+    "wizardLaunch": "NOT_TESTED_FOR_THIS_VERSION",
+    "loginAndGameplay": "NOT_REACHED",
+    "hotUpdate": "NOT_REACHED"
+  },
+  "publicationVerification": {
+    "status": "PASS",
+    "remoteExistenceVerified": true,
+    "checkedUtc": "2026-12-09T13:51:01.000890+00:00",
+    "authenticated": false,
+    "releaseUrl": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/tag/v1.2.3",
+    "assets": [
+      {
+        "name": "tw.sonet.magiaexedra-1.2.3-26112616.xapk",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/tw.sonet.magiaexedra-1.2.3-26112616.xapk",
+        "bytes": 901557328,
+        "githubDigest": "sha256:2d67a240a452518e4bf9f8b33120a0edaad0f9752b1c2204c2726c36e410c447",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            65535
+          ],
+          [
+            450778664,
+            450844199
+          ],
+          [
+            901491792,
+            901557327
+          ]
+        ]
+      },
+      {
+        "name": "SHA256SUMS-tw-1.2.3.txt",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/SHA256SUMS-tw-1.2.3.txt",
+        "bytes": 367,
+        "githubDigest": "sha256:3225d60de5271f7d293b7cb2e92b9b5beca48db027342dcbb52753e69d3a679c",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            366
+          ]
+        ]
+      }
+    ]
+  },
+  "fullAnonymousReadback": {
+    "checkedUtc": "2026-12-09T13:59:45.771418+00:00",
+    "authenticated": false,
+    "assets": [
+      {
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/tw.sonet.magiaexedra-1.2.3-26112616.xapk",
+        "bytes": 901557328,
+        "sha256": "2d67a240a452518e4bf9f8b33120a0edaad0f9752b1c2204c2726c36e410c447",
+        "http": 200
+      },
+      {
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/SHA256SUMS-tw-1.2.3.txt",
+        "bytes": 367,
+        "sha256": "3225d60de5271f7d293b7cb2e92b9b5beca48db027342dcbb52753e69d3a679c",
+        "http": 200
+      }
+    ]
+  }
+}

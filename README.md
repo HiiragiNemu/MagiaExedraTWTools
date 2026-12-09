@@ -1,4 +1,22 @@
-# Magia Exedra TW / JP Original XAPK Installer
+# Magia Exedra 台服 / 日服原版 Android 客户端
+
+## 2026-12-09 原包下载
+
+- [台服原版 1.2.3（26112616）](https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/tw.sonet.magiaexedra-1.2.3-26112616.xapk) · [SHA-256](mobile/SHA256SUMS-tw-1.2.3.txt) · [验签及完整下载记录](docs/TW_CLIENT_1.2.3_VERIFICATION.json)
+- [日服原版 3.25.1（26120119）](https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk) · [SHA-256](mobile/SHA256SUMS-jp-3.25.1.txt) · [验签及完整下载记录](docs/JP_CLIENT_3.25.1_VERIFICATION.json)
+
+两区原包均为 Android 9+、arm64-v8a。每包三个 APK 均通过原签名核验，公开下载已经匿名完整读回，SHA-256 与原件一致。
+
+**台服：** 台服 1.2.3 在 MuMu 上手动原位升级成功，但启动时提示从 Google Play 获取，未进入登录或资源更新。此次手动安装与旧工具流程不同；本版经向导安装后的启动、手机运行均未验证。请保留账号资料，不要先卸载。
+
+**日服：** 3.25.1 仅完成文件核验，尚未实测安装和启动。
+
+**工具与原包分开发布。** 当前公开工具仍为 v1.4.3，内置清单和手机脚本尚未切换到上述两版。请勿将旧版运行记录当作本次通过，也不要跳过版本或签名校验。
+
+[中文下载站](https://madeinmagius-site.pages.dev/#home/tw-mumu) · [全部历史发布](https://github.com/HiiragiNemu/MagiaExedraTWTools/releases)
+
+## 既有安装工具与历史记录（下文版本不代表本次原包）
+
 
 Public, reproducible tools for installing or upgrading the **original, unmodified
 Taiwan and Japan Android clients** without switching the Google Play account
@@ -13,7 +31,7 @@ verification, backup, and rollback.
 
 **[打开 Exedra TW / JP 下载站](https://hiiraginemu.github.io/madeinmagius-site/#exedra)** — 直接下载文件，阅读电脑 / MuMu 与手机中文教程。
 
-## 2026-10-31 更新：JP 3.22.0 / TW 1.1.4 / 工具仍 v1.4.3
+## 历史：2026-10-31 更新：JP 3.22.0 / TW 1.1.4 / 工具仍 v1.4.3
 
 > **JP 3.22.0 原包已公开并匿名核验**：完整包大小、服务器 SHA-256、分段内容与本地原包一致，三个 APK 原始签名通过。新版设备安装、启动和登录尚未实测。工具实现与版本仍为 v1.4.3，已公开的工具 ZIP 不替换，TW 1.1.4 不变。
 

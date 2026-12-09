@@ -1,0 +1,103 @@
+{
+  "platform": "android-jp",
+  "packageName": "com.aniplex.magia.exedra.jp",
+  "versionName": "3.25.1",
+  "versionCode": 26120119,
+  "minSdk": 28,
+  "verifiedAt": "2026-12-09",
+  "publicationStatus": "PUBLISHED",
+  "xapk": {
+    "length": 1063507636,
+    "sha256": "aaafb086a918b7d5ce867041781af9514d545dd73f30afe25781db564b530159",
+    "assetName": "com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk"
+  },
+  "splits": {
+    "base": {
+      "length": 13460875,
+      "sha256": "a68e50738beee584db0913d5823060c841e0f69fbc8a6c07f06fbc62f2fa09e2"
+    },
+    "base_assets": {
+      "length": 716878781,
+      "sha256": "a526b641c6abcd7f958eed44ce350b165665cddf1f92742949c39b10ceb8c768"
+    },
+    "config.arm64_v8a": {
+      "length": 333163509,
+      "sha256": "9eb13fce470756a1fca9c72568096a5a20f0dd5ed414165286afcdb7927bb04b"
+    }
+  },
+  "signerCertificateSha256": "352ac1e016112fcbb1867771ab5887af0790e64c70ed30d4f7b00801840a1168",
+  "signatureVerification": {
+    "status": "PASS",
+    "method": "apksigner verify and aapt dump badging; both SDK tools on all three APKs",
+    "basis": "2026-12-09 signature verification"
+  },
+  "source": {
+    "endpoint": "https://d.apkpure.net/b/XAPK/com.aniplex.magia.exedra.jp?version=latest",
+    "mutable": true
+  },
+  "runtime": {
+    "installation": "NOT_TESTED_FOR_THIS_VERSION",
+    "loginAndGameplay": "NOT_TESTED_FOR_THIS_VERSION"
+  },
+  "publicationVerification": {
+    "status": "PASS",
+    "remoteExistenceVerified": true,
+    "checkedUtc": "2026-12-09T14:02:16.473760+00:00",
+    "authenticated": false,
+    "releaseUrl": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/tag/jp-v3.25.1",
+    "assets": [
+      {
+        "name": "com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk",
+        "bytes": 1063507636,
+        "githubDigest": "sha256:aaafb086a918b7d5ce867041781af9514d545dd73f30afe25781db564b530159",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            65535
+          ],
+          [
+            531753818,
+            531819353
+          ],
+          [
+            1063442100,
+            1063507635
+          ]
+        ]
+      },
+      {
+        "name": "SHA256SUMS-jp-3.25.1.txt",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/SHA256SUMS-jp-3.25.1.txt",
+        "bytes": 382,
+        "githubDigest": "sha256:cc5017aba63194a85a08bb5e7409f5e6f9cf8d76d09a1ec17c6cb3ed42d04451",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            381
+          ]
+        ]
+      }
+    ]
+  },
+  "fullAnonymousReadback": {
+    "checkedUtc": "2026-12-09T14:04:47.707518+00:00",
+    "authenticated": false,
+    "assets": [
+      {
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk",
+        "bytes": 1063507636,
+        "sha256": "aaafb086a918b7d5ce867041781af9514d545dd73f30afe25781db564b530159",
+        "http": 200
+      },
+      {
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/SHA256SUMS-jp-3.25.1.txt",
+        "bytes": 382,
+        "sha256": "cc5017aba63194a85a08bb5e7409f5e6f9cf8d76d09a1ec17c6cb3ed42d04451",
+        "http": 200
+      }
+    ]
+  }
+}
