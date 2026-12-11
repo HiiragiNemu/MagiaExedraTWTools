@@ -1045,6 +1045,55 @@ def verify_installed_snapshot(after: dict[str, Any], xapk: XapkIdentity) -> None
         raise ToolError(f"Installed versionCode {after['versionCode']!r} does not match {xapk.version_code!r}")
 
 
+def _foreground_after_launch(adb: AdbRunner, dump: str) -> str:
+    """Require the exact game component on the focused display, not a background PID."""
+    display = None
+    records: dict[int | None, dict[str, list[str]]] = {}
+    for raw in dump.splitlines():
+        line = raw.strip()
+        header = re.match(r"Display\s+#(\d+)\b", line)
+        if header:
+            display = int(header[1])
+            records.setdefault(display, {})
+            continue
+        field = re.match(r"(topResumedActivity|mResumedActivity)\s*[:=]", line)
+        if field:
+            records.setdefault(display, {}).setdefault(field[1], []).append(line)
+
+    def focus_ids(text: str) -> set[int]:
+        return {int(n) for n in re.findall(
+            r"(?m)^\s*(?:mTopFocusedDisplayId|mFocusedDisplayId|FocusedDisplayId)\s*[:=]\s*(-?\d+)\b",
+            text,
+        )}
+
+    displays = {d for d in records if d is not None}
+    focused = focus_ids(dump)
+    if len(displays) > 1 and not focused:
+        # MuMu can keep a resumed activity on every display. Never choose the
+        # first one, or treat Play on an unrelated display as the launch result.
+        result = adb.run(["shell", "dumpsys input | grep FocusedDisplayId"], check=False)
+        if result.returncode == 0:
+            focused = focus_ids(result.stdout)
+    if len(focused) > 1 or (len(displays) > 1 and not focused):
+        raise ToolError("Cannot identify a unique focused display after launch")
+    target = next(iter(focused or displays), None) if displays else None
+    if -1 in focused or (displays and target not in displays):
+        raise ToolError("Focused display has no matching activity record")
+    current = records.get(target, {})
+    # A null or malformed top record is not permission to trust a stale task.
+    lines = current.get("topResumedActivity", current.get("mResumedActivity", []))
+    if not lines:
+        raise ToolError("No resumed foreground Activity on the target display")
+    for line in lines:
+        match = re.search(r"(?:^|[\s:={])([A-Za-z0-9_.]+)/[A-Za-z0-9_.$]+(?=$|[\s},])", line)
+        package = match[1] if match else None
+        if package == "com.android.vending":
+            raise ToolError(f"Google Play resumed instead of the game: {line}")
+        if package != PACKAGE_NAME:
+            raise ToolError(f"Game not confirmed in foreground on display {target}: {line}")
+    return lines[0]
+
+
 def launch_and_verify(adb: AdbRunner, wait_seconds: float) -> dict[str, Any]:
     launched = adb.run(
         ["shell", "monkey", "-p", PACKAGE_NAME, "-c", "android.intent.category.LAUNCHER", "1"]
@@ -1054,19 +1103,14 @@ def launch_and_verify(adb: AdbRunner, wait_seconds: float) -> dict[str, Any]:
     time.sleep(wait_seconds)
     pid_result = adb.run(["shell", "pidof", PACKAGE_NAME], check=False)
     activity_result = adb.run(["shell", "dumpsys", "activity", "activities"], check=False)
-    resumed = next(
-        (
-            line.strip()
-            for line in activity_result.stdout.splitlines()
-            if "mResumedActivity" in line or "topResumedActivity" in line
-        ),
-        None,
+    if activity_result.returncode != 0:
+        raise ToolError("Could not read foreground Activity after launch")
+    resumed = _foreground_after_launch(adb, activity_result.stdout)
+    process_alive = pid_result.returncode == 0 and bool(
+        re.fullmatch(r"[1-9]\d*(?:\s+[1-9]\d*)*", pid_result.stdout.strip())
     )
-    if resumed and "com.android.vending" in resumed:
-        raise ToolError(f"Google Play resumed instead of the game: {resumed}")
-    process_alive = pid_result.returncode == 0 and bool(pid_result.stdout.strip())
-    if not process_alive and (not resumed or PACKAGE_NAME not in resumed):
-        raise ToolError("The game process/Activity was not observable after launch")
+    if not process_alive:
+        raise ToolError("Game Activity was observed but its process was not confirmed")
     return {"attempted": True, "processAlive": process_alive, "resumedActivity": resumed}
 
 

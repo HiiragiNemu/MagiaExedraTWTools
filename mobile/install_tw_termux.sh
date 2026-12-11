@@ -1,30 +1,30 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# Install/update the pinned, unmodified Magia Exedra TW 1.1.4 XAPK from Termux.
+# Install/update the pinned, unmodified Magia Exedra TW 1.2.3 XAPK from Termux.
 # Android 11+ Wireless debugging must already be paired and connected.
 
 set -euo pipefail
 
 PACKAGE_NAME="tw.sonet.magiaexedra"
 INSTALLER_PACKAGE="com.android.vending"
-EXPECTED_VERSION_NAME="1.1.4"
-EXPECTED_VERSION_CODE="26091812"
+EXPECTED_VERSION_NAME="1.2.3"
+EXPECTED_VERSION_CODE="26112616"
 
-EXPECTED_XAPK_SIZE="769647949"
-EXPECTED_XAPK_SHA256="4cc19af8dbb8091f93e0252738b59e794b1ba8aa14aba15ee5a7cab93ec90e6a"
+EXPECTED_XAPK_SIZE="901557328"
+EXPECTED_XAPK_SHA256="2d67a240a452518e4bf9f8b33120a0edaad0f9752b1c2204c2726c36e410c447"
 
-EXPECTED_BASE_SIZE="15525983"
-EXPECTED_BASE_SHA256="804fbc65427bb1f807de47049b216b61cfe4a945bcb3f3cdab53be8519129877"
-EXPECTED_ASSETS_SIZE="522717141"
-EXPECTED_ASSETS_SHA256="95b2bd70d37aad9cfdc81a570272d615b620f4928574acf96c4f068e95638c75"
-EXPECTED_ARM64_SIZE="231103403"
-EXPECTED_ARM64_SHA256="0e073825714e4530db73bd87bf3781ab73d97f86388cc92f73e3c24d701902fc"
+EXPECTED_BASE_SIZE="15665825"
+EXPECTED_BASE_SHA256="f82b2a6e3b6f26989aef2fc9e37bb3fb562e9ef020de8a620698f8e0057f9132"
+EXPECTED_ASSETS_SIZE="641789078"
+EXPECTED_ASSETS_SHA256="d0984b1f2d2b2a15d6ec8aefacd26289b27a8417c6833689ff7edaebca9d15c7"
+EXPECTED_ARM64_SIZE="243801003"
+EXPECTED_ARM64_SHA256="e29574b9bac7071786400e93790f127fcf9ee30721573fc3bf266e470242c3d7"
 
 usage() {
     cat <<'EOF'
 Usage:
   bash mobile/install_tw_termux.sh [--serial WIRELESS_ADB_SERIAL] /path/to/original.xapk
 
-The script accepts only the pinned original TW 1.1.4 XAPK. It verifies the
+The script accepts only the pinned original TW 1.2.3 XAPK. It verifies the
 whole XAPK and all three split APKs, installs with -r while attributing the
 installer to com.android.vending, verifies the installed package, force-stops
 it, and never launches the game.

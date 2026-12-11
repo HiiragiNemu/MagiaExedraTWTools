@@ -17,6 +17,7 @@
   <nav aria-label="主导航"><a href="#downloads">下载</a><a href="#guide">中文教程</a><a href="#faq">常见问题</a><a class="repo-link" href="{{REPO}}">GitHub ↗</a></nav>
 </header>
 <main>
+    <aside class="verification-note"><p>台服 1.2.3 在 MuMu 上手动原位升级成功，但启动时提示从 Google Play 获取，未进入登录或资源更新。此次手动安装与旧工具流程不同；本版经向导安装后的启动、手机运行均未验证。请保留账号资料，不要先卸载。 日服 3.25.1 尚未实测启动。</p></aside>
   <section class="hero wrap" aria-labelledby="title">
     <div class="hero-copy">
       <p class="eyebrow"><span></span> 原版台服 / 日服 · {{PUBLICATION_LABEL}}</p>
@@ -72,7 +73,7 @@
         <li><span class="step-number">3</span><div><h3>使用 Install with Options 安装完整 split</h3><p>安装 <a href="https://github.com/zacharee/InstallWithOptions/releases">Install with Options 官方 Release</a>，授予 Shizuku 权限，<strong>一次选中全部三个 APK</strong>。Installer package name 填写：</p><div class="command"><code id="installer-name">com.android.vending</code><button type="button" class="copy" data-copy="installer-name">复制</button></div><p>保持签名验证开启，不勾选无关的降级／跳过验证选项。升级不要先卸载已有游戏。</p></div></li>
         <li><span class="step-number">4</span><div><h3>确认版本，再手动启动</h3><p>在应用信息中确认 {{VERSION}}。安装与账号登录是不同环节；出现签名不兼容时停止，不要通过卸载清数据来试错。</p><a class="text-link" href="{{REPO}}/blob/main/docs/TW_ANDROID_PHONE_INSTALL.zh-CN.md">完整手机教程：含 Termux 强校验路线 ↗</a></div></li>
       </ol>
-      <aside class="guide-tip"><b>使用 Termux 的用户</b><p>请下载工具 {{TOOLS_VERSION}}，同步更新 <code>mobile/install_tw_termux.sh</code>。旧手机脚本固定为 1.1.2 或 1.1.3，会正确拒绝新版包；不要手工跳过校验。</p><p>GUI 安装器不会自动核对本仓库哈希，安装前请自行校验。</p></aside>
+      <aside class="guide-tip"><b>使用 Termux 的用户</b><p>请下载工具 {{TOOLS_VERSION}}，同步更新 <code>mobile/install_tw_termux.sh</code>。旧手机脚本固定为旧版，会正确拒绝新版包；不要手工跳过校验。</p><p>GUI 安装器不会自动核对本仓库哈希，安装前请自行校验。</p></aside>
     </div>
   </div></section>
 

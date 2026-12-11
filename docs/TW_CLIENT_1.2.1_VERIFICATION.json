@@ -1,0 +1,42 @@
+{
+  "platform": "android-tw",
+  "packageName": "tw.sonet.magiaexedra",
+  "versionName": "1.2.1",
+  "versionCode": 26112317,
+  "minSdk": 28,
+  "verifiedAt": "2026-12-09",
+  "publicationStatus": "LOCAL_ONLY",
+  "xapk": {
+    "length": 901557328,
+    "sha256": "984687446905c160d84ebc33be3db0a8ff63659412f5def2994350afc4aa602f",
+    "assetName": "tw.sonet.magiaexedra-1.2.1.xapk"
+  },
+  "splits": {
+    "base": {
+      "length": 15665825,
+      "sha256": "b137029d6e1f6e200e4f1d1743b31c3d4017c6c9090d5e657b6795d28163585a"
+    },
+    "base_assets": {
+      "length": 641789078,
+      "sha256": "e7c8c0291aa11e45870e055de20e4b48f6ff2c0816e4bd800909bab913ed61b7"
+    },
+    "config.arm64_v8a": {
+      "length": 243801003,
+      "sha256": "ed3d7376f72e95ee49310796df0df40b40c6c42f11d8f29345afe9b66dc67c63"
+    }
+  },
+  "signerCertificateSha256": "5cc7d069ae980bcc92129f1238d2e4377bb31f881b1a51635afe9bb1c4db57c9",
+  "signatureVerification": {
+    "status": "PASS",
+    "method": "apksigner verify and aapt dump badging; both SDK tools on all three APKs",
+    "basis": "2026-11-26 signature receipt + 12/09 file recheck"
+  },
+  "source": {
+    "endpoint": "https://d.apkpure.net/b/XAPK/tw.sonet.magiaexedra?version=latest",
+    "mutable": true
+  },
+  "runtime": {
+    "installation": "NOT_TESTED_FOR_THIS_VERSION",
+    "loginAndGameplay": "NOT_TESTED_FOR_THIS_VERSION"
+  }
+}

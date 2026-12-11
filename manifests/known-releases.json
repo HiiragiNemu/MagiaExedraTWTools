@@ -1,19 +1,62 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-10-20",
+  "verifiedAt": "2026-12-09",
   "packageName": "tw.sonet.magiaexedra",
-  "source": "Original signed XAPK; fixed public GitHub mirror verified by anonymous readback.",
-  "latestVersion": "1.1.4",
-  "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.1.4/tw.sonet.magiaexedra-1.1.4-26091812.xapk",
+  "source": "Original publisher-signed XAPK. See publicationVerification for mirror checks.",
+  "latestVersion": "1.2.3",
+  "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/tw.sonet.magiaexedra-1.2.3-26112616.xapk",
   "upstreamVerification": {
-    "checkedAt": "2026-10-20",
-    "latestObservedVersion": "1.1.4",
-    "result": "Downloaded XAPK and three original APK signatures verified; public mirror verified.",
-    "sourceDownloadEndpoint": "https://d.apkpure.net/b/XAPK/tw.sonet.magiaexedra?version=latest",
-    "googlePlayUrl": "https://play.google.com/store/apps/details?id=tw.sonet.magiaexedra",
-    "signatureContinuity": "all three APKs match the previously verified original publisher certificate"
+    "checkedAt": "2026-12-09",
+    "latestObservedVersion": "1.2.3",
+    "result": "Google Play version metadata, XAPK integrity and all three original APK signatures checked."
   },
   "releases": [
+    {
+      "versionName": "1.2.3",
+      "versionCode": 26112616,
+      "length": 901557328,
+      "sha256": "2d67a240a452518e4bf9f8b33120a0edaad0f9752b1c2204c2726c36e410c447",
+      "minSdk": 28,
+      "splits": {
+        "base": {
+          "length": 15665825,
+          "sha256": "f82b2a6e3b6f26989aef2fc9e37bb3fb562e9ef020de8a620698f8e0057f9132"
+        },
+        "base_assets": {
+          "length": 641789078,
+          "sha256": "d0984b1f2d2b2a15d6ec8aefacd26289b27a8417c6833689ff7edaebca9d15c7"
+        },
+        "config.arm64_v8a": {
+          "length": 243801003,
+          "sha256": "e29574b9bac7071786400e93790f127fcf9ee30721573fc3bf266e470242c3d7"
+        }
+      },
+      "publicationStatus": "PUBLISHED",
+      "signingCertificateSha256": "5cc7d069ae980bcc92129f1238d2e4377bb31f881b1a51635afe9bb1c4db57c9"
+    },
+    {
+      "versionName": "1.2.1",
+      "versionCode": 26112317,
+      "length": 901557328,
+      "sha256": "984687446905c160d84ebc33be3db0a8ff63659412f5def2994350afc4aa602f",
+      "minSdk": 28,
+      "splits": {
+        "base": {
+          "length": 15665825,
+          "sha256": "b137029d6e1f6e200e4f1d1743b31c3d4017c6c9090d5e657b6795d28163585a"
+        },
+        "base_assets": {
+          "length": 641789078,
+          "sha256": "e7c8c0291aa11e45870e055de20e4b48f6ff2c0816e4bd800909bab913ed61b7"
+        },
+        "config.arm64_v8a": {
+          "length": 243801003,
+          "sha256": "ed3d7376f72e95ee49310796df0df40b40c6c42f11d8f29345afe9b66dc67c63"
+        }
+      },
+      "publicationStatus": "LOCAL_ONLY",
+      "signingCertificateSha256": "5cc7d069ae980bcc92129f1238d2e4377bb31f881b1a51635afe9bb1c4db57c9"
+    },
     {
       "versionName": "1.1.4",
       "versionCode": 26091812,
@@ -101,32 +144,55 @@
   ],
   "publicationStatus": "PUBLISHED",
   "publicationVerification": {
-    "checkedUtc": "2026-10-20T09:36:45.918538+00:00",
+    "status": "PASS",
+    "remoteExistenceVerified": true,
+    "checkedUtc": "2026-12-09T13:51:01.000890+00:00",
     "authenticated": false,
-    "method": "Anonymous API server SHA-256 digest plus fixed URL HEAD/length and bounded byte-range equality; small checksum files fully read. No redundant full XAPK download.",
+    "releaseUrl": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/tag/v1.2.3",
     "assets": [
       {
-        "name": "tw.sonet.magiaexedra-1.1.4-26091812.xapk",
-        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.1.4/tw.sonet.magiaexedra-1.1.4-26091812.xapk",
-        "apiHttp": 200,
-        "headHttp": 200,
-        "length": 769647949,
-        "githubAssetDigest": "sha256:4cc19af8dbb8091f93e0252738b59e794b1ba8aa14aba15ee5a7cab93ec90e6a",
-        "digestMatchesOriginal": true,
-        "rangeHttp": 206,
-        "contentRange": "bytes 0-65535/769647949",
-        "first65536BytesMatch": true
+        "name": "tw.sonet.magiaexedra-1.2.3-26112616.xapk",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/tw.sonet.magiaexedra-1.2.3-26112616.xapk",
+        "bytes": 901557328,
+        "githubDigest": "sha256:2d67a240a452518e4bf9f8b33120a0edaad0f9752b1c2204c2726c36e410c447",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            65535
+          ],
+          [
+            450778664,
+            450844199
+          ],
+          [
+            901491792,
+            901557327
+          ]
+        ]
       },
       {
-        "name": "SHA256SUMS-tw-1.1.4.txt",
-        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.1.4/SHA256SUMS-tw-1.1.4.txt",
-        "apiHttp": 200,
-        "headHttp": 200,
-        "length": 367,
-        "githubAssetDigest": "sha256:736514dc3cadd80da121c048263f4c1e6cf509ac06821b73706da1c09a3f4f7c",
-        "digestMatchesOriginal": true,
-        "fullSmallFileHashMatch": true
+        "name": "SHA256SUMS-tw-1.2.3.txt",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.2.3/SHA256SUMS-tw-1.2.3.txt",
+        "bytes": 367,
+        "githubDigest": "sha256:3225d60de5271f7d293b7cb2e92b9b5beca48db027342dcbb52753e69d3a679c",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            366
+          ]
+        ]
       }
     ]
+  },
+  "previousPublishedRelease": {
+    "versionName": "1.1.4",
+    "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/v1.1.4/tw.sonet.magiaexedra-1.1.4-26091812.xapk"
+  },
+  "toolsCompatibility": {
+    "toolsVersion": "1.4.4",
+    "onlineSelection": "--download-latest",
+    "offlineSelection": "--xapk with the included manifest"
   }
 }

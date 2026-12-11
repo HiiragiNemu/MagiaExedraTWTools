@@ -1,11 +1,57 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2026-10-31",
+  "verifiedAt": "2026-12-09",
   "packageName": "com.aniplex.magia.exedra.jp",
-  "source": "Original signed XAPK verified and published at a fixed GitHub release URL; anonymous size, digest and bounded content readback passed.",
-  "latestVersion": "3.22.0",
-  "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.22.0/com.aniplex.magia.exedra.jp-3.22.0-26102219.xapk",
+  "source": "Original publisher-signed XAPK. See publicationVerification for mirror checks.",
+  "latestVersion": "3.25.1",
+  "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk",
   "releases": [
+    {
+      "versionName": "3.25.1",
+      "versionCode": 26120119,
+      "length": 1063507636,
+      "sha256": "aaafb086a918b7d5ce867041781af9514d545dd73f30afe25781db564b530159",
+      "minSdk": 28,
+      "splits": {
+        "base": {
+          "length": 13460875,
+          "sha256": "a68e50738beee584db0913d5823060c841e0f69fbc8a6c07f06fbc62f2fa09e2"
+        },
+        "base_assets": {
+          "length": 716878781,
+          "sha256": "a526b641c6abcd7f958eed44ce350b165665cddf1f92742949c39b10ceb8c768"
+        },
+        "config.arm64_v8a": {
+          "length": 333163509,
+          "sha256": "9eb13fce470756a1fca9c72568096a5a20f0dd5ed414165286afcdb7927bb04b"
+        }
+      },
+      "publicationStatus": "PUBLISHED",
+      "signerCertificateSha256": "352ac1e016112fcbb1867771ab5887af0790e64c70ed30d4f7b00801840a1168"
+    },
+    {
+      "versionName": "3.24.5",
+      "versionCode": 26111311,
+      "length": 1059813828,
+      "sha256": "cf8f83205979e92f0a8a220c7831165f6c4d39fb7c705a1802500d48ca0b82a9",
+      "minSdk": 28,
+      "splits": {
+        "base": {
+          "length": 13460875,
+          "sha256": "fde80bba667a66edde0b9839eda6ed740c933fa2b441cea5a2e2560a10046b21"
+        },
+        "base_assets": {
+          "length": 714659533,
+          "sha256": "e361e8e2add1b272767027a567037982b99d0e8aa37b753a571bf3ce698e35ff"
+        },
+        "config.arm64_v8a": {
+          "length": 331688949,
+          "sha256": "76f0fc6716b14e1b6f181793554e0fac14bf8330c3392de43a43847e4d2008ac"
+        }
+      },
+      "publicationStatus": "LOCAL_ONLY",
+      "signerCertificateSha256": "352ac1e016112fcbb1867771ab5887af0790e64c70ed30d4f7b00801840a1168"
+    },
     {
       "versionName": "3.22.0",
       "versionCode": 26102219,
@@ -121,87 +167,60 @@
   ],
   "publicationStatus": "PUBLISHED",
   "upstreamVerification": {
-    "checkedAt": "2026-10-31",
-    "latestObservedVersion": "3.22.0",
-    "result": "Complete XAPK and all three original APK signatures verified; fixed JP 3.22.0 public mirror verified anonymously.",
-    "sourceDownloadEndpoint": "https://d.apkpure.net/b/XAPK/com.aniplex.magia.exedra.jp?version=latest",
-    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.aniplex.magia.exedra.jp",
-    "signatureContinuity": "all three APKs match the previously verified original publisher certificate"
+    "checkedAt": "2026-12-09",
+    "latestObservedVersion": "3.25.1",
+    "result": "Google Play version metadata, XAPK integrity and all three original APK signatures checked."
   },
   "publicationVerification": {
     "status": "PASS",
     "remoteExistenceVerified": true,
-    "checkedUtc": "2026-10-30T18:30:25.018674+00:00",
+    "checkedUtc": "2026-12-09T14:02:16.473760+00:00",
     "authenticated": false,
-    "releaseUrl": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/tag/jp-v3.22.0",
-    "releaseId": 429336761,
-    "method": "Anonymous API full-asset SHA-256 digest, fixed URL HEAD size, XAPK first 65536 byte equality and full small checksum readback; no second complete XAPK download.",
+    "releaseUrl": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/tag/jp-v3.25.1",
     "assets": [
       {
-        "name": "com.aniplex.magia.exedra.jp-3.22.0-26102219.xapk",
-        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.22.0/com.aniplex.magia.exedra.jp-3.22.0-26102219.xapk",
-        "bytes": 950073201,
-        "sha256": "6d5e82ae0ea11860b972dab8bdd91bff258694e2447c355e0b8dc9a372407f91",
-        "githubDigest": "sha256:6d5e82ae0ea11860b972dab8bdd91bff258694e2447c355e0b8dc9a372407f91",
-        "headStatus": 200,
-        "headBytes": 950073201,
-        "rangeStatus": 206,
-        "contentRange": "bytes 0-65535/950073201",
-        "rangeBytes": 65536,
+        "name": "com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/com.aniplex.magia.exedra.jp-3.25.1-26120119.xapk",
+        "bytes": 1063507636,
+        "githubDigest": "sha256:aaafb086a918b7d5ce867041781af9514d545dd73f30afe25781db564b530159",
         "rangeMatchesLocal": true,
-        "verificationScope": "GitHub full-asset digest plus size and first 65536 bytes, not a second full download"
+        "ranges": [
+          [
+            0,
+            65535
+          ],
+          [
+            531753818,
+            531819353
+          ],
+          [
+            1063442100,
+            1063507635
+          ]
+        ]
       },
       {
-        "name": "SHA256SUMS-jp-3.22.0.txt",
-        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.22.0/SHA256SUMS-jp-3.22.0.txt",
-        "bytes": 386,
-        "sha256": "22d1615f629517fef013222a0c4f1c4d59b57fe5ec158928a8199e5b12dc815c",
-        "githubDigest": "sha256:22d1615f629517fef013222a0c4f1c4d59b57fe5ec158928a8199e5b12dc815c",
-        "headStatus": 200,
-        "headBytes": 386,
-        "fullGetStatus": 200,
-        "fullContentHashMatches": true
+        "name": "SHA256SUMS-jp-3.25.1.txt",
+        "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.25.1/SHA256SUMS-jp-3.25.1.txt",
+        "bytes": 382,
+        "githubDigest": "sha256:cc5017aba63194a85a08bb5e7409f5e6f9cf8d76d09a1ec17c6cb3ed42d04451",
+        "rangeMatchesLocal": true,
+        "ranges": [
+          [
+            0,
+            381
+          ]
+        ]
       }
     ]
   },
   "previousPublishedRelease": {
-    "versionName": "3.21.2",
-    "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.21.2/com.aniplex.magia.exedra.jp-3.21.2-26102016.xapk",
-    "publicationVerification": {
-      "checkedUtc": "2026-10-22T11:21:52.443009+00:00",
-      "authenticated": false,
-      "method": "Anonymous API server SHA-256 digest plus fixed URL HEAD/length and bounded byte-range equality; small checksum files fully read. No redundant full XAPK download.",
-      "assets": [
-        {
-          "name": "com.aniplex.magia.exedra.jp-3.21.2-26102016.xapk",
-          "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.21.2/com.aniplex.magia.exedra.jp-3.21.2-26102016.xapk",
-          "apiHttp": 200,
-          "headHttp": 200,
-          "length": 958742220,
-          "githubAssetDigest": "sha256:6bbae00ab7e95b5e6f391ecf48c9d7a628599615a96cf0d0953ec1e08bef0a45",
-          "digestMatchesOriginal": true,
-          "rangeHttp": 206,
-          "contentRange": "bytes 0-65535/958742220",
-          "first65536BytesMatch": true
-        },
-        {
-          "name": "SHA256SUMS-jp-3.21.2.txt",
-          "url": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.21.2/SHA256SUMS-jp-3.21.2.txt",
-          "apiHttp": 200,
-          "headHttp": 200,
-          "length": 382,
-          "githubAssetDigest": "sha256:c182b76cad6f458a38f4b96131f32f6d00eab4e2a82d1a8341b616f551ce2eb0",
-          "digestMatchesOriginal": true,
-          "fullSmallFileHashMatch": true
-        }
-      ]
-    }
+    "versionName": "3.22.0",
+    "latestEndpoint": "https://github.com/HiiragiNemu/MagiaExedraTWTools/releases/download/jp-v3.22.0/com.aniplex.magia.exedra.jp-3.22.0-26102219.xapk"
   },
   "toolsCompatibility": {
-    "toolsVersion": "1.4.3",
-    "newToolsRelease": false,
-    "immutableToolsZipUnchanged": true,
-    "onlineSelection": "--download-latest or --check-release refreshes main metadata in memory; --check-release does not persist it.",
-    "localXapk": "--xapk alone does not refresh. With the old tools ZIP, pass the current --release-manifest explicitly."
+    "toolsVersion": "1.4.4",
+    "onlineSelection": "--download-latest",
+    "offlineSelection": "--xapk with the included manifest"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "platform": "android-jp",
+  "packageName": "com.aniplex.magia.exedra.jp",
+  "versionName": "3.24.5",
+  "versionCode": 26111311,
+  "minSdk": 28,
+  "verifiedAt": "2026-12-09",
+  "publicationStatus": "LOCAL_ONLY",
+  "xapk": {
+    "length": 1059813828,
+    "sha256": "cf8f83205979e92f0a8a220c7831165f6c4d39fb7c705a1802500d48ca0b82a9",
+    "assetName": "com.aniplex.magia.exedra.jp-3.24.5.xapk"
+  },
+  "splits": {
+    "base": {
+      "length": 13460875,
+      "sha256": "fde80bba667a66edde0b9839eda6ed740c933fa2b441cea5a2e2560a10046b21"
+    },
+    "base_assets": {
+      "length": 714659533,
+      "sha256": "e361e8e2add1b272767027a567037982b99d0e8aa37b753a571bf3ce698e35ff"
+    },
+    "config.arm64_v8a": {
+      "length": 331688949,
+      "sha256": "76f0fc6716b14e1b6f181793554e0fac14bf8330c3392de43a43847e4d2008ac"
+    }
+  },
+  "signerCertificateSha256": "352ac1e016112fcbb1867771ab5887af0790e64c70ed30d4f7b00801840a1168",
+  "signatureVerification": {
+    "status": "PASS",
+    "method": "apksigner verify and aapt dump badging; both SDK tools on all three APKs",
+    "basis": "2026-11-26 signature receipt + 12/09 file recheck"
+  },
+  "source": {
+    "endpoint": "https://d.apkpure.net/b/XAPK/com.aniplex.magia.exedra.jp?version=latest",
+    "mutable": true
+  },
+  "runtime": {
+    "installation": "NOT_TESTED_FOR_THIS_VERSION",
+    "loginAndGameplay": "NOT_TESTED_FOR_THIS_VERSION"
+  }
+}

@@ -82,6 +82,7 @@
       }
     ]
   },
+  "toolsVersion": "1.4.4",
   "fullAnonymousReadback": {
     "checkedUtc": "2026-12-09T14:04:47.707518+00:00",
     "authenticated": false,
